@@ -5,7 +5,7 @@ categories:
 tags:
   - Data Science
   - Causal Inference
-  - SimpsonsParadox
+  - Simpson's Paradox
   - Statistics
   - Experiment
   - Alternative Explanations
