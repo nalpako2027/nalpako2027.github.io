@@ -9,8 +9,6 @@ tags:
   - Statistics
   - Experiment
   - Alternative Explanations
-header:
-  teaser: "assets/images/ab_test_simpson_single.gif"
 ---
 In an A/B test, a new feature wins on Friday.
 It wins again on Saturday.
